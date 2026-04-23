@@ -248,6 +248,10 @@ export default function LandingPage() {
       title="Common Questions"
       description="Answers to your concerns about quality control services."
       faqsAnimation="slide-up"
+      buttons={[
+        {
+          text: "Contact Us",          href: "#contact"}
+      ]}
     />
   </div>
 
