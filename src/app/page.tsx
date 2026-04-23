@@ -66,7 +66,7 @@ export default function LandingPage() {
           handle: "@johndoe",
           testimonial: "Exceptional service, they caught issues we missed.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-side-view-construction-engineer-using-tablet_23-2148233673.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-side-view-construction-engineer-using-tablet_23-2148233673.jpg?_wi=1",
           imageAlt: "construction site quality control",
         },
         {
@@ -74,7 +74,7 @@ export default function LandingPage() {
           handle: "@janesmith",
           testimonial: "Professional and very detailed inspections.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/car-mechanic-with-tablet-near-car-work-clothes_1157-46161.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/car-mechanic-with-tablet-near-car-work-clothes_1157-46161.jpg?_wi=1",
           imageAlt: "construction site quality control",
         },
         {
@@ -82,7 +82,7 @@ export default function LandingPage() {
           handle: "@rbrown",
           testimonial: "Highly recommended for all construction sites.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/hands-engineer-working-blueprint-construction-concept-engineering-tools-vintage-tone-retro-filter-effect-soft-focus-selective-focus_1418-481.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/hands-engineer-working-blueprint-construction-concept-engineering-tools-vintage-tone-retro-filter-effect-soft-focus-selective-focus_1418-481.jpg?_wi=1",
           imageAlt: "construction site quality control",
         },
         {
@@ -90,7 +90,7 @@ export default function LandingPage() {
           handle: "@awilson",
           testimonial: "The QC report was comprehensive and easy to understand.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/architects-works-front-building-site_1398-1736.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/architects-works-front-building-site_1398-1736.jpg?_wi=1",
           imageAlt: "construction site quality control",
         },
         {
@@ -98,7 +98,7 @@ export default function LandingPage() {
           handle: "@mtaylor",
           testimonial: "Fast turnaround and high quality results.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/technical-plan-drawing-laptop_23-2148393168.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/technical-plan-drawing-laptop_23-2148393168.jpg?_wi=1",
           imageAlt: "construction site quality control",
         },
       ]}
@@ -108,7 +108,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/medium-shot-side-view-construction-engineer-using-tablet_23-2148233673.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/medium-shot-side-view-construction-engineer-using-tablet_23-2148233673.jpg?_wi=2"
       imageAlt="construction site quality control"
       mediaAnimation="blur-reveal"
       avatars={[
@@ -194,7 +194,7 @@ export default function LandingPage() {
           title: "Structural Health Monitoring",
           description: "Detailed monitoring and data acquisition to ensure long-term structural integrity.",
           media: {
-            imageSrc: "http://img.b2bpic.net/free-photo/car-mechanic-with-tablet-near-car-work-clothes_1157-46161.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/car-mechanic-with-tablet-near-car-work-clothes_1157-46161.jpg?_wi=2",
             imageAlt: "material testing construction lab",
           },
           items: [
@@ -208,14 +208,14 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-side-view-construction-engineer-using-tablet_23-2148233673.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-side-view-construction-engineer-using-tablet_23-2148233673.jpg?_wi=3",
           imageAlt: "material testing construction lab",
         },
         {
           title: "Blueprint Review & Compliance",
           description: "Comprehensive document review against building codes and standards.",
           media: {
-            imageSrc: "http://img.b2bpic.net/free-photo/hands-engineer-working-blueprint-construction-concept-engineering-tools-vintage-tone-retro-filter-effect-soft-focus-selective-focus_1418-481.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/hands-engineer-working-blueprint-construction-concept-engineering-tools-vintage-tone-retro-filter-effect-soft-focus-selective-focus_1418-481.jpg?_wi=2",
             imageAlt: "architectural blueprints professional",
           },
           items: [
@@ -229,14 +229,14 @@ export default function LandingPage() {
             },
           ],
           reverse: true,
-          imageSrc: "http://img.b2bpic.net/free-photo/architects-works-front-building-site_1398-1736.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/architects-works-front-building-site_1398-1736.jpg?_wi=2",
           imageAlt: "material testing construction lab",
         },
         {
           title: "Site Safety Management",
           description: "Ongoing management and inspection protocols to keep workers and site assets safe.",
           media: {
-            imageSrc: "http://img.b2bpic.net/free-photo/technical-plan-drawing-laptop_23-2148393168.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/technical-plan-drawing-laptop_23-2148393168.jpg?_wi=2",
             imageAlt: "building inspection digital report",
           },
           items: [
@@ -250,7 +250,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/computer-display-empty-facility-used-upgrading-solar-plant-machinery_482257-118310.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/computer-display-empty-facility-used-upgrading-solar-plant-machinery_482257-118310.jpg?_wi=1",
           imageAlt: "material testing construction lab",
         },
       ]}
@@ -270,13 +270,13 @@ export default function LandingPage() {
           id: "1",
           name: "Foundation Check",
           price: "$1,200",
-          imageSrc: "http://img.b2bpic.net/free-photo/technical-plan-drawing-laptop_23-2148393168.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/technical-plan-drawing-laptop_23-2148393168.jpg?_wi=3",
         },
         {
           id: "2",
           name: "Structural Scan",
           price: "$2,500",
-          imageSrc: "http://img.b2bpic.net/free-photo/computer-display-empty-facility-used-upgrading-solar-plant-machinery_482257-118310.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/computer-display-empty-facility-used-upgrading-solar-plant-machinery_482257-118310.jpg?_wi=2",
         },
         {
           id: "3",
