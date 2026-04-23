@@ -54,7 +54,7 @@ export default function LandingPage() {
       testimonials={[
         {
           name: "John Doe",          handle: "@johndoe",          testimonial: "Exceptional service, they caught issues we missed.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-side-view-construction-engineer-using-tablet_23-2148233673.jpg",          imageAlt: "construction site quality control"},
+          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-side-view-construction-engineer-using-tablet_23-2148233673.jpg?_wi=1",          imageAlt: "construction site quality control"},
         {
           name: "Jane Smith",          handle: "@janesmith",          testimonial: "Professional and very detailed inspections.",          rating: 5,
           imageSrc: "http://img.b2bpic.net/free-photo/car-mechanic-with-tablet-near-car-work-clothes_1157-46161.jpg",          imageAlt: "construction site quality control"},
@@ -63,16 +63,16 @@ export default function LandingPage() {
           imageSrc: "http://img.b2bpic.net/free-photo/hands-engineer-working-blueprint-construction-concept-engineering-tools-vintage-tone-retro-filter-effect-soft-focus-selective-focus_1418-481.jpg",          imageAlt: "construction site quality control"},
         {
           name: "Alice Wilson",          handle: "@awilson",          testimonial: "The QC report was comprehensive and easy to understand.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/architects-works-front-building-site_1398-1736.jpg",          imageAlt: "construction site quality control"},
+          imageSrc: "http://img.b2bpic.net/free-photo/architects-works-front-building-site_1398-1736.jpg?_wi=1",          imageAlt: "construction site quality control"},
         {
           name: "Mark Taylor",          handle: "@mtaylor",          testimonial: "Fast turnaround and high quality results.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/technical-plan-drawing-laptop_23-2148393168.jpg",          imageAlt: "construction site quality control"},
+          imageSrc: "http://img.b2bpic.net/free-photo/technical-plan-drawing-laptop_23-2148393168.jpg?_wi=1",          imageAlt: "construction site quality control"},
       ]}
       buttons={[
         {
           text: "Get Started",          href: "#contact"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/medium-shot-side-view-construction-engineer-using-tablet_23-2148233673.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/medium-shot-side-view-construction-engineer-using-tablet_23-2148233673.jpg?_wi=2"
       imageAlt="construction site quality control"
       mediaAnimation="blur-reveal"
       avatars={[
@@ -130,7 +130,7 @@ export default function LandingPage() {
       features={[
         {
           title: "Structural Health Monitoring",          description: "Detailed monitoring and data acquisition to ensure long-term structural integrity.",          media: {
-            imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-side-view-construction-engineer-using-tablet_23-2148233673.jpg",            imageAlt: "material testing construction lab"},
+            imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-side-view-construction-engineer-using-tablet_23-2148233673.jpg?_wi=3",            imageAlt: "material testing construction lab"},
           items: [
             {
               icon: Zap,
@@ -143,7 +143,7 @@ export default function LandingPage() {
         },
         {
           title: "Blueprint Review & Compliance",          description: "Comprehensive document review against building codes and standards.",          media: {
-            imageSrc: "http://img.b2bpic.net/free-photo/architects-works-front-building-site_1398-1736.jpg",            imageAlt: "architectural blueprints professional"},
+            imageSrc: "http://img.b2bpic.net/free-photo/architects-works-front-building-site_1398-1736.jpg?_wi=2",            imageAlt: "architectural blueprints professional"},
           items: [
             {
               icon: CheckCircle,
@@ -156,7 +156,7 @@ export default function LandingPage() {
         },
         {
           title: "Site Safety Management",          description: "Ongoing management and inspection protocols to keep workers and site assets safe.",          media: {
-            imageSrc: "http://img.b2bpic.net/free-photo/technical-plan-drawing-laptop_23-2148393168.jpg",            imageAlt: "building inspection digital report"},
+            imageSrc: "http://img.b2bpic.net/free-photo/technical-plan-drawing-laptop_23-2148393168.jpg?_wi=2",            imageAlt: "building inspection digital report"},
           items: [
             {
               icon: Shield,
@@ -181,7 +181,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "1",          name: "Foundation Check",          price: "$1,200",          imageSrc: "http://img.b2bpic.net/free-photo/technical-plan-drawing-laptop_23-2148393168.jpg"},
+          id: "1",          name: "Foundation Check",          price: "$1,200",          imageSrc: "http://img.b2bpic.net/free-photo/technical-plan-drawing-laptop_23-2148393168.jpg?_wi=3"},
         {
           id: "2",          name: "Structural Scan",          price: "$2,500",          imageSrc: "http://img.b2bpic.net/free-photo/computer-display-empty-facility-used-upgrading-solar-plant-machinery_482257-118310.jpg"},
         {
